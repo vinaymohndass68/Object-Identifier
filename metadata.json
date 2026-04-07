@@ -1,0 +1,7 @@
+{
+  "name": "Object Identifier",
+  "description": "Upload or capture an image to identify all the objects within it using AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
